@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "godot-mcp"
+version = "0.1.0"
+description = "Local Godot editor bridge for MCP-style tool routing."
+readme = "README.md"
+requires-python = ">=3.11"
+keywords = ["godot", "mcp", "editor", "automation", "websocket"]
+dependencies = [
+    "websockets>=14,<16",
+]
+
+[project.scripts]
+godot-mcp = "godot_mcp.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["godot_mcp"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "addons/godot_mcp",
+    "docs/development.md",
+    "docs/protocol.md",
+    "docs/tool-reference.md",
+    "godot_mcp",
+    "scripts",
+    "README.md",
+    "pyproject.toml",
+    "project.godot",
+    "scenes/mcp_sandbox.tscn",
+]

@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local tooling caches
+.firecrawl/
+tools/downloads/
+tools/godot/
+artifacts/
+
+# Godot local editor state
+.godot/
+
+# Local/private Godot workspaces and prototype content
+godot_project/
+
+# Local research notes that are not part of the public addon package
+docs/reference/
+docs/specs/
