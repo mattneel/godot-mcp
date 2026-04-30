@@ -9,6 +9,7 @@ description = "Local Godot editor bridge for MCP-style tool routing."
 readme = "README.md"
 requires-python = ">=3.11"
 keywords = ["godot", "mcp", "editor", "automation", "websocket"]
+license = "MIT"
 dependencies = [
     "websockets>=14,<16",
 ]

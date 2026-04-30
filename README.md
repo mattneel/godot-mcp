@@ -113,7 +113,6 @@ The zip is written to `dist/godot_mcp_addon.zip`.
 - `scripts/`: Development and packaging helpers.
 - `docs/`: Tool and protocol documentation.
 
-## Publishing Note
+## License
 
-Choose and add a license before publishing publicly. Without an explicit license,
-outside users do not have clear reuse rights.
+MIT. See [LICENSE](LICENSE).
